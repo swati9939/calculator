@@ -1,48 +1,27 @@
 
-import streamlit as st
+# calculator.py
 
-# Page configuration
-st.set_page_config(
-    page_title="My Calculator",
-    page_icon="🧮",
-    layout="centered"
-)
+def calculate(num1, operator, num2):
+    """Perform basic mathematical calculations."""
 
-# Frontend
-st.title("🧮 Simple Calculator")
-st.write("Perform basic mathematical operations.")
+    if operator == "+":
+        return num1 + num2
 
-# Input numbers
-num1 = st.number_input("Enter First Number", value=0.0)
-num2 = st.number_input("Enter Second Number", value=0.0)
+    elif operator == "-":
+        return num1 - num2
 
-# Select operation
-operation = st.selectbox(
-    "Choose Operation",
-    ["Addition (+)", "Subtraction (-)",
-     "Multiplication (*)", "Division (/)"]
-)
+    elif operator == "*":
+        return num1 * num2
 
-# Backend calculation
-if st.button("Calculate"):
-    if operation == "Addition (+)":
-        result = num1 + num2
-
-    elif operation == "Subtraction (-)":
-        result = num1 - num2
-
-    elif operation == "Multiplication (*)":
-        result = num1 * num2
-
-    elif operation == "Division (/)":
+    elif operator == "/":
         if num2 == 0:
-            st.error("Cannot divide by zero!")
-            result = None
-        else:
-            result = num1 / num2
+            raise ZeroDivisionError("Cannot divide by zero!")
+        return num1 / num2
 
-    if result is not None:
-        st.success(f"Result: {result}")
+    else:
+        raise ValueError("Invalid operator!")
 
-# Clear information
-st.caption("Created using Python and Streamlit")
+
+def percentage(number):
+    """Convert a number into its percentage value."""
+    return number / 100
