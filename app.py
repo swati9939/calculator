@@ -27,7 +27,7 @@ st.markdown("""
 }
 
 .display {
-    background-color: #172337;
+    background-color: #90EE90;
     color: #00e5ff;
     padding: 20px;
     border-radius: 12px;
