@@ -15,7 +15,7 @@ st.set_page_config(
 st.markdown("""
 <style>
 .stApp {
-    background: emerald green(#50C878);
+    background: pure white(#FFFFFF);
     color: white;
 }
 
