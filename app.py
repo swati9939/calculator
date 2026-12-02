@@ -15,7 +15,7 @@ st.set_page_config(
 st.markdown("""
 <style>
 .stApp {
-    background: linear-gradient(135deg, #101827, #243b55);
+    background: pastel pink(#FFD1DC);
     color: white;
 }
 
